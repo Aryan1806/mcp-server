@@ -1,0 +1,36 @@
+<!doctype html>
+<html>
+<head>
+  <meta charset="utf-8" />
+  <title>MCP Inspector — Keyword Search Tool</title>
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <style>
+    body { font-family: Arial, sans-serif; max-width: 800px; margin: 2rem auto; padding: 1rem; }
+    input, button { padding: 0.5rem; margin: 0.25rem 0; width: 100%; box-sizing: border-box; }
+    pre { background:#f4f4f4; padding: 1rem; overflow:auto; }
+    .row { display:flex; gap:1rem; }
+    label { font-weight:600; }
+  </style>
+</head>
+<body>
+  <h1>MCP Inspector</h1>
+  <p>Upload a text file and enter a keyword. The server will return lines that contain the keyword.</p>
+
+  <form id="searchForm">
+    <label>Choose file (text file):</label>
+    <input type="file" id="fileInput" name="file" accept=".txt,.log,.csv,.md" required />
+
+    <label>Keyword:</label>
+    <input type="text" id="keyword" name="keyword" placeholder="enter keyword" required />
+
+    <button type="submit">Search</button>
+  </form>
+
+  <h2>Output</h2>
+  <div id="output">
+    <em>No results yet</em>
+  </div>
+
+  <script src="inspector.js"></script>
+</body>
+</html>
